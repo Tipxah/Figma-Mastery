@@ -1,62 +1,35 @@
-# Figma Mastery Course
+# Figma Mastery
 
-![Figma Logo](https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg)  
-*A structured learning path to master Figma design tools and workflows*
+My personal study roadmap for deepening my Figma and UI/UX practice.
 
-## 📚 Course Overview
+I'm a brand and graphic designer extending my work into interface design. This repository tracks that learning in public: one module at a time, with practice files and notes added as each module is completed.
 
-This repository contains a complete Figma learning curriculum organized into 12 modules, each focusing on key aspects of Figma design. From fundamental concepts to advanced techniques, this course will guide you through becoming proficient in Figma.
+> **Status:** roadmap defined, modules in progress. Practice work is added here as it's finished. Nothing is listed as complete until it is.
 
-## 🗂 Course Structure
+## Roadmap
 
-1. **01_Frames_and_Layouts** - Foundation of Figma workspace and frame basics
-2. **02_Auto_Layout** - Mastering responsive design with Auto Layout
-3. **03_Components_and_Variants** - Building reusable design elements
-4. **04_Styles** - Working with color, text, and effect styles
-5. **05_Constraints_and_Responsive_Resizing** - Creating adaptable designs
-6. **06_Variants_and_Interactive_Components** - Advanced component techniques
-7. **07_Prototyping_and_Smart_Animate** - Creating interactive prototypes
-8. **08_Design_Systems_and_Team_Libraries** - Collaborative design systems
-9. **09_Vector_Networks_and_Boolean_Operations** - Advanced vector editing
-10. **10_Plugins_and_Integrations** - Extending Figma's functionality
-11. **11_Collaboration_and_Version_Control** - Team workflows in Figma
-12. **12_Accessibility_and_Inclusive_Design** - Creating accessible interfaces
+| # | Module | Focus | Status |
+|---|---|---|---|
+| 01 | Frames and layouts | Workspace, frames, grids | Planned |
+| 02 | Auto Layout | Responsive, content-driven layouts | Planned |
+| 03 | Components and variants | Reusable interface elements | Planned |
+| 04 | Styles | Colour, text and effect styles | Planned |
+| 05 | Constraints and resizing | Layouts that adapt across screen sizes | Planned |
+| 06 | Interactive components | States and micro-interactions | Planned |
+| 07 | Prototyping and Smart Animate | Clickable flows and transitions | Planned |
+| 08 | Design systems and libraries | Tokens, shared libraries, documentation | Planned |
+| 09 | Vector networks and boolean operations | Icon and illustration construction | Planned |
+| 10 | Plugins and integrations | Extending the workflow, including AI plugins | Planned |
+| 11 | Collaboration and version control | Branching, reviews and handoff | Planned |
+| 12 | Accessibility and inclusive design | Contrast, type scale, focus and touch targets | Planned |
 
-Each module contains:
-- `Notes.md` - Key concepts and learning materials
-- `Quiz.md` - Knowledge check questions
-- `Assignment.md` - Practical exercises
-- `Solutions/` - Example solutions (available after assignment completion)
+## How each module will be documented
 
-## 🚀 Getting Started
+- **Practice:** screenshots of the exercise and a link to the Figma file.
+- **Notes:** what I learned and how it applies to my brand and campaign work.
 
-1. Clone this repository or download the files
-2. Work through the modules in sequence
-3. Complete all quizzes and assignments for each module
-4. Check your solutions against the provided answers (after attempting)
+## More of my work
 
-## 🛠 Prerequisites
+Brand identity, campaign and packaging case studies are on my [GitHub profile](https://github.com/Tipxah) and [Behance](https://www.behance.net/isaackmacharia).
 
-- Figma account (free or professional)
-- Basic understanding of UI/UX concepts (helpful but not required)
-- Recommended: Figma desktop app installed
-
-## 🤝 Contributing
-
-Contributions are welcome! If you'd like to:
-- Suggest improvements to course materials
-- Add additional resources
-- Correct any errors
-
-Please open an issue or submit a pull request.
-
-## 📜 License
-
-This course material is provided under the [MIT License](LICENSE).
-
-## 📧 Contact
-https://api.whatsapp.com/send/?phone=%2B254745384268&text&type=phone_number&app_absent=0
-
-
-
-
+[Portfolio](https://tipxahgraphics.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/isaack-macharia-45aa682ab/) · [isaackmacharia27@gmail.com](mailto:isaackmacharia27@gmail.com)
